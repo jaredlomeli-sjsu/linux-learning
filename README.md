@@ -1,10 +1,10 @@
 # Linux Learning
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
-![Cert Track](https://img.shields.io/badge/studying%20for-Security%2B%20SY0--701-9b59b6)
+![Cert Track](https://img.shields.io/badge/Security%2B%20SY0--701-passed-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-VirtualBox%20%7C%20HTML-blue)
 
-Personal repo tracking my Linux and security learning on the road to **CompTIA Security+ (SY0-701)**. It holds two related but separate projects: a hands-on SEC+ lab series built on VirtualBox, and a course report on Cisco's free Linux fundamentals course.
+Personal repo tracking my Linux and security learning built while studying for **CompTIA Security+ (SY0-701)**, which I passed in July 2026. It holds two related but separate projects: a hands-on SEC+ lab series built on VirtualBox, and a course report on Cisco's free Linux fundamentals course.
 
 ---
 
@@ -36,4 +36,4 @@ The CISCO course covers the command-line foundation that the hands-on labs actua
 
 ## Why This Exists
 
-Both projects support the same goal: building practical, hands-on security fundamentals while studying for Security+. The labs provide the offense/defense muscle memory (attacking Metasploitable, then watching Wazuh detect it); the CISCO course report provides the Linux command-line foundation everything else depends on.
+Both projects supported the same goal: building practical, hands-on security fundamentals while studying for Security+. The labs provided the offense/defense muscle memory (attacking Metasploitable, then watching Wazuh detect it); the CISCO course report provided the Linux command-line foundation everything else depends on.
